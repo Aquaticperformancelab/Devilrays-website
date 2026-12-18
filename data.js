@@ -20,7 +20,7 @@ const CONFIG = {
   // Nomor WhatsApp klub, format internasional tanpa + (mis. "6281234567890").
   // Jika dikosongkan, pendaftar memilih sendiri kontak tujuan di WhatsApp.
   whatsapp: "628112931103",
-  instagram: "",          // mis. "devilrays.aquatics"
+  instagram: "devilraysaquatics",          // mis. "devilrays.aquatics"
   email: "devilraysaquatics@gmail.com",              // mis. "halo@devilrays.id"
   // Link Google Business Profile Devilrays (isi setelah profil terverifikasi).
   // Selama kosong, tombol peta membuka titik lokasi kolam di Google Maps.
